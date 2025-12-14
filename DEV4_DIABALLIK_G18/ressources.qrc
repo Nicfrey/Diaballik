@@ -1,0 +1,14 @@
+<!DOCTYPE RCC>
+<RCC>
+    <qresource prefix="/ressources">
+		<file alias="icon">sprites/intro/icon.png</file>
+        <file alias="white">sprites/pieces/white.png</file>
+        <file alias="whiteBall">sprites/pieces/whiteBall.png</file>
+        <file alias="black">sprites/pieces/black.png</file>
+		<file alias="blackBall">sprites/pieces/blackBall.png</file>
+		<file alias="backBlack">sprites/Board/backBlack.png</file>
+		<file alias="backWhite">sprites/Board/backWhite.png</file>
+		<file alias="logo">sprites/intro/logo.png</file>
+		<file alias="selected">sprites/Board/selected.png</file>
+    </qresource>
+</RCC>
